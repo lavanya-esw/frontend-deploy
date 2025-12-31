@@ -1,0 +1,6 @@
+deployment:
+  imageRepo: lavanyaesw/frontend
+  imageVersion: IMAGE_VERSION
+service:
+  type: LoadBalancer
+  servicePort: 80
